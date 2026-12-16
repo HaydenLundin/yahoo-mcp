@@ -1,6 +1,6 @@
 # Draft comment for cloudflare/workerd#7310
 
-Status: not posted. **This bug is already filed:** https://github.com/cloudflare/workerd/issues/7310, open since 2026-09-10, root cause identified by the reporter, no comments yet. Do not open a new issue; add the text below as a comment on that one. Posting is a public action in the operator's name.
+Status: posted 2026-10-07 as a comment on https://github.com/cloudflare/workerd/issues/7310. The issue was closed as completed on 2026-12-01, fixed by cloudflare/workerd#7339 (merged 2026-09-15, first released in workerd 1.20260916.1). Nothing further to post; the text below is kept as the record of what was sent.
 
 ---
 

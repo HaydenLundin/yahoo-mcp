@@ -370,7 +370,7 @@ Outcomes:
 
 Notes from the spike:
 1. A freshly registered workers.dev subdomain returned an opaque `internal error` for every path for ~2 minutes. Wait; don't debug code.
-2. Local workerd logs `Uncaught TypeError ... reading 'emit'` from `process.emitWarning` after a MaxListeners warning. It does not occur on the edge. Cosmetic.
+2. Local workerd logs `Uncaught TypeError ... reading 'emit'` from `process.emitWarning` after a MaxListeners warning. It does not occur on the edge. Cosmetic. **Update (2026-12-16):** the MaxListeners warning was cloudflare/workerd#7310, fixed in workerd 1.20260916.1 (cloudflare/workerd#7339). On the pinned workerd 1.20261006.1 neither message appears; see `docs/rules/debugging-rules.md`.
 3. Yahoo reported INBOX `EXISTS` as exactly 10000 across runs while new mail arrived. Verify whether Yahoo caps exposed messages before relying on `total` in `search_messages`.
 4. pnpm ≥ 10 must allowlist the `workerd` and `esbuild` build scripts (`pnpm.onlyBuiltDependencies`) or wrangler has no runtime binary.
 
